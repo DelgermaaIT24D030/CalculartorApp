@@ -2,15 +2,36 @@
 {
     partial class Form1
     {
-        /// <summary>
-        ///  Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
+        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.Button btnBackspace;
+        private System.Windows.Forms.Button btnCE;
+        private System.Windows.Forms.Button btnC;
+        private System.Windows.Forms.Button btnMC;
+        private System.Windows.Forms.Button btn7;
+        private System.Windows.Forms.Button btn8;
+        private System.Windows.Forms.Button btn9;
+        private System.Windows.Forms.Button btnDiv;
+        private System.Windows.Forms.Button btnSqrt;
+        private System.Windows.Forms.Button btnMA;
+        private System.Windows.Forms.Button btn4;
+        private System.Windows.Forms.Button btn5;
+        private System.Windows.Forms.Button btn6;
+        private System.Windows.Forms.Button btnMul;
+        private System.Windows.Forms.Button btnPercent;
+        private System.Windows.Forms.Button btnMS;
+        private System.Windows.Forms.Button btn1;
+        private System.Windows.Forms.Button btn2;
+        private System.Windows.Forms.Button btn3;
+        private System.Windows.Forms.Button btnSub;
+        private System.Windows.Forms.Button btn0Right;
+        private System.Windows.Forms.Button btnMPlus;
+        private System.Windows.Forms.Button btn0Left;
+        private System.Windows.Forms.Button btnSquare;
+        private System.Windows.Forms.Button btnDot;
+        private System.Windows.Forms.Button btnAdd;
+        private System.Windows.Forms.Button btnEqual;
 
-        /// <summary>
-        ///  Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -20,382 +41,333 @@
             base.Dispose(disposing);
         }
 
-        #region Windows Form Designer generated code
-
-        /// <summary>
-        ///  Required method for Designer support - do not modify
-        ///  the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
-            button1 = new Button();
-            button2 = new Button();
-            txtDisplay = new TextBox();
-            button3 = new Button();
-            button4 = new Button();
-            button5 = new Button();
-            button6 = new Button();
-            button7 = new Button();
-            button8 = new Button();
-            button9 = new Button();
-            button10 = new Button();
-            button11 = new Button();
-            button12 = new Button();
-            button13 = new Button();
-            button14 = new Button();
-            button15 = new Button();
-            button16 = new Button();
-            button17 = new Button();
-            button18 = new Button();
-            button19 = new Button();
-            button20 = new Button();
-            button21 = new Button();
-            button22 = new Button();
-            button23 = new Button();
-            button24 = new Button();
-            button25 = new Button();
-            button26 = new Button();
-            button27 = new Button();
-            SuspendLayout();
-            // 
-            // button1
-            // 
-            button1.ForeColor = Color.Red;
-            button1.Location = new Point(90, 99);
-            button1.Name = "button1";
-            button1.Size = new Size(94, 29);
-            button1.TabIndex = 0;
-            button1.Text = "Backspase";
-            button1.UseVisualStyleBackColor = true;
-            button1.Click += button1_Click;
-            // 
-            // button2
-            // 
-            button2.Location = new Point(90, 134);
-            button2.Name = "button2";
-            button2.Size = new Size(44, 41);
-            button2.TabIndex = 1;
-            button2.Text = "7";
-            button2.UseVisualStyleBackColor = true;
-            button2.Click += button2_Click;
-            // 
-            // txtDisplay
-            // 
-            txtDisplay.Font = new Font("Segoe UI", 16.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtDisplay.Location = new Point(12, 12);
-            txtDisplay.Name = "txtDisplay";
-            txtDisplay.ReadOnly = true;
-            txtDisplay.Size = new Size(338, 43);
-            txtDisplay.TabIndex = 3;
-            txtDisplay.Text = "                                          0                                           0\r\n";
-            txtDisplay.TextAlign = HorizontalAlignment.Right;
-            // 
-            // button3
-            // 
-            button3.Location = new Point(190, 181);
-            button3.Name = "button3";
-            button3.Size = new Size(44, 41);
-            button3.TabIndex = 4;
-            button3.Text = "6";
-            button3.UseVisualStyleBackColor = true;
-            // 
-            // button4
-            // 
-            button4.ForeColor = Color.Red;
-            button4.Location = new Point(240, 181);
-            button4.Name = "button4";
-            button4.Size = new Size(44, 41);
-            button4.TabIndex = 5;
-            button4.Text = "*";
-            button4.UseVisualStyleBackColor = true;
-            // 
-            // button5
-            // 
-            button5.Location = new Point(290, 181);
-            button5.Name = "button5";
-            button5.Size = new Size(44, 41);
-            button5.TabIndex = 6;
-            button5.Text = "%";
-            button5.UseVisualStyleBackColor = true;
-            // 
-            // button6
-            // 
-            button6.Location = new Point(290, 134);
-            button6.Name = "button6";
-            button6.Size = new Size(44, 41);
-            button6.TabIndex = 7;
-            button6.TabStop = false;
-            button6.Text = "sqrt";
-            button6.UseVisualStyleBackColor = true;
-            // 
-            // button7
-            // 
-            button7.ForeColor = Color.Red;
-            button7.Location = new Point(240, 134);
-            button7.Name = "button7";
-            button7.Size = new Size(44, 41);
-            button7.TabIndex = 8;
-            button7.Text = "/";
-            button7.UseVisualStyleBackColor = true;
-            // 
-            // button8
-            // 
-            button8.Location = new Point(190, 134);
-            button8.Name = "button8";
-            button8.Size = new Size(44, 41);
-            button8.TabIndex = 9;
-            button8.Text = "9";
-            button8.UseVisualStyleBackColor = true;
-            // 
-            // button9
-            // 
-            button9.Location = new Point(140, 134);
-            button9.Name = "button9";
-            button9.Size = new Size(44, 41);
-            button9.TabIndex = 10;
-            button9.Text = "8";
-            button9.UseVisualStyleBackColor = true;
-            // 
-            // button10
-            // 
-            button10.Location = new Point(140, 181);
-            button10.Name = "button10";
-            button10.Size = new Size(44, 41);
-            button10.TabIndex = 11;
-            button10.Text = "5";
-            button10.UseVisualStyleBackColor = true;
-            // 
-            // button11
-            // 
-            button11.Location = new Point(90, 228);
-            button11.Name = "button11";
-            button11.Size = new Size(44, 41);
-            button11.TabIndex = 12;
-            button11.Text = "1";
-            button11.UseVisualStyleBackColor = true;
-            // 
-            // button12
-            // 
-            button12.Location = new Point(140, 228);
-            button12.Name = "button12";
-            button12.Size = new Size(44, 41);
-            button12.TabIndex = 13;
-            button12.Text = "2";
-            button12.UseVisualStyleBackColor = true;
-            // 
-            // button13
-            // 
-            button13.Location = new Point(190, 228);
-            button13.Name = "button13";
-            button13.Size = new Size(44, 41);
-            button13.TabIndex = 14;
-            button13.Text = "3";
-            button13.UseVisualStyleBackColor = true;
-            // 
-            // button14
-            // 
-            button14.Location = new Point(90, 181);
-            button14.Name = "button14";
-            button14.Size = new Size(44, 41);
-            button14.TabIndex = 15;
-            button14.Text = "4";
-            button14.UseVisualStyleBackColor = true;
-            // 
-            // button15
-            // 
-            button15.ForeColor = Color.Red;
-            button15.Location = new Point(240, 228);
-            button15.Name = "button15";
-            button15.Size = new Size(44, 41);
-            button15.TabIndex = 16;
-            button15.Text = "-";
-            button15.UseVisualStyleBackColor = true;
-            // 
-            // button16
-            // 
-            button16.Location = new Point(290, 228);
-            button16.Name = "button16";
-            button16.Size = new Size(44, 41);
-            button16.TabIndex = 17;
-            button16.Text = "1/x";
-            button16.UseVisualStyleBackColor = true;
-            // 
-            // button17
-            // 
-            button17.Location = new Point(140, 275);
-            button17.Name = "button17";
-            button17.Size = new Size(44, 41);
-            button17.TabIndex = 18;
-            button17.Text = "+/-";
-            button17.UseVisualStyleBackColor = true;
-            // 
-            // button18
-            // 
-            button18.Location = new Point(190, 275);
-            button18.Name = "button18";
-            button18.Size = new Size(44, 41);
-            button18.TabIndex = 19;
-            button18.Text = ".";
-            button18.UseVisualStyleBackColor = true;
-            // 
-            // button19
-            // 
-            button19.ForeColor = Color.Red;
-            button19.Location = new Point(240, 275);
-            button19.Name = "button19";
-            button19.Size = new Size(44, 41);
-            button19.TabIndex = 20;
-            button19.Text = "+";
-            button19.UseVisualStyleBackColor = true;
-            // 
-            // button20
-            // 
-            button20.ForeColor = Color.Red;
-            button20.Location = new Point(290, 275);
-            button20.Name = "button20";
-            button20.Size = new Size(44, 41);
-            button20.TabIndex = 21;
-            button20.Text = "=";
-            button20.UseVisualStyleBackColor = true;
-            // 
-            // button21
-            // 
-            button21.Location = new Point(90, 275);
-            button21.Name = "button21";
-            button21.Size = new Size(44, 41);
-            button21.TabIndex = 22;
-            button21.Text = "0";
-            button21.UseVisualStyleBackColor = true;
-            // 
-            // button22
-            // 
-            button22.ForeColor = Color.Red;
-            button22.Location = new Point(183, 99);
-            button22.Name = "button22";
-            button22.Size = new Size(72, 29);
-            button22.TabIndex = 23;
-            button22.Text = "CE";
-            button22.UseVisualStyleBackColor = true;
-            button22.Click += button22_Click;
-            // 
-            // button23
-            // 
-            button23.ForeColor = Color.Red;
-            button23.Location = new Point(261, 99);
-            button23.Name = "button23";
-            button23.Size = new Size(73, 29);
-            button23.TabIndex = 24;
-            button23.Text = "C";
-            button23.UseVisualStyleBackColor = true;
-            // 
-            // button24
-            // 
-            button24.ForeColor = Color.Red;
-            button24.Location = new Point(18, 134);
-            button24.Name = "button24";
-            button24.Size = new Size(45, 38);
-            button24.TabIndex = 25;
-            button24.Text = "MC";
-            button24.UseVisualStyleBackColor = true;
-            // 
-            // button25
-            // 
-            button25.ForeColor = Color.Red;
-            button25.Location = new Point(18, 278);
-            button25.Name = "button25";
-            button25.Size = new Size(45, 38);
-            button25.TabIndex = 26;
-            button25.Text = "M+";
-            button25.UseVisualStyleBackColor = true;
-            // 
-            // button26
-            // 
-            button26.ForeColor = Color.Red;
-            button26.Location = new Point(18, 231);
-            button26.Name = "button26";
-            button26.Size = new Size(45, 38);
-            button26.TabIndex = 27;
-            button26.Text = "MS";
-            button26.UseVisualStyleBackColor = true;
-            // 
-            // button27
-            // 
-            button27.ForeColor = Color.Red;
-            button27.Location = new Point(18, 184);
-            button27.Name = "button27";
-            button27.Size = new Size(45, 38);
-            button27.TabIndex = 28;
-            button27.Text = "MR";
-            button27.UseVisualStyleBackColor = true;
-            // 
+            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.btnBackspace = new System.Windows.Forms.Button();
+            this.btnCE = new System.Windows.Forms.Button();
+            this.btnC = new System.Windows.Forms.Button();
+            this.btnMC = new System.Windows.Forms.Button();
+            this.btn7 = new System.Windows.Forms.Button();
+            this.btn8 = new System.Windows.Forms.Button();
+            this.btn9 = new System.Windows.Forms.Button();
+            this.btnDiv = new System.Windows.Forms.Button();
+            this.btnSqrt = new System.Windows.Forms.Button();
+            this.btnMA = new System.Windows.Forms.Button();
+            this.btn4 = new System.Windows.Forms.Button();
+            this.btn5 = new System.Windows.Forms.Button();
+            this.btn6 = new System.Windows.Forms.Button();
+            this.btnMul = new System.Windows.Forms.Button();
+            this.btnPercent = new System.Windows.Forms.Button();
+            this.btnMS = new System.Windows.Forms.Button();
+            this.btn1 = new System.Windows.Forms.Button();
+            this.btn2 = new System.Windows.Forms.Button();
+            this.btn3 = new System.Windows.Forms.Button();
+            this.btnSub = new System.Windows.Forms.Button();
+            this.btn0Right = new System.Windows.Forms.Button();
+            this.btnMPlus = new System.Windows.Forms.Button();
+            this.btn0Left = new System.Windows.Forms.Button();
+            this.btnSquare = new System.Windows.Forms.Button();
+            this.btnDot = new System.Windows.Forms.Button();
+            this.btnAdd = new System.Windows.Forms.Button();
+            this.btnEqual = new System.Windows.Forms.Button();
+            this.SuspendLayout();
+
+            // textBox1
+            this.textBox1.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold);
+            this.textBox1.Location = new System.Drawing.Point(20, 20);
+            this.textBox1.Name = "textBox1";
+            this.textBox1.ReadOnly = true;
+            this.textBox1.Size = new System.Drawing.Size(340, 36);
+            this.textBox1.TabIndex = 0;
+            this.textBox1.Text = "0";
+            this.textBox1.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
+
+            // Row 1
+            this.btnBackspace.BackColor = System.Drawing.Color.Silver;
+            this.btnBackspace.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnBackspace.Location = new System.Drawing.Point(88, 70);
+            this.btnBackspace.Name = "btnBackspace";
+            this.btnBackspace.Size = new System.Drawing.Size(128, 42);
+            this.btnBackspace.Text = "Backspace";
+            this.btnBackspace.UseVisualStyleBackColor = false;
+            this.btnBackspace.Click += new System.EventHandler(this.btnBackspace_Click);
+
+            this.btnCE.BackColor = System.Drawing.Color.Silver;
+            this.btnCE.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnCE.Location = new System.Drawing.Point(224, 70);
+            this.btnCE.Name = "btnCE";
+            this.btnCE.Size = new System.Drawing.Size(60, 42);
+            this.btnCE.Text = "CE";
+            this.btnCE.UseVisualStyleBackColor = false;
+            this.btnCE.Click += new System.EventHandler(this.btnCE_Click);
+
+            this.btnC.BackColor = System.Drawing.Color.Silver;
+            this.btnC.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnC.Location = new System.Drawing.Point(292, 70);
+            this.btnC.Name = "btnC";
+            this.btnC.Size = new System.Drawing.Size(68, 42);
+            this.btnC.Text = "C";
+            this.btnC.UseVisualStyleBackColor = false;
+            this.btnC.Click += new System.EventHandler(this.btnC_Click);
+
+            // Row 2
+            this.btnMC.BackColor = System.Drawing.Color.Silver;
+            this.btnMC.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnMC.Location = new System.Drawing.Point(20, 122);
+            this.btnMC.Name = "btnMC";
+            this.btnMC.Size = new System.Drawing.Size(54, 46);
+            this.btnMC.Text = "MC";
+            this.btnMC.UseVisualStyleBackColor = false;
+            this.btnMC.Click += new System.EventHandler(this.btnMC_Click);
+
+            this.btn7.BackColor = System.Drawing.Color.Silver;
+            this.btn7.ForeColor = System.Drawing.Color.RoyalBlue;
+            this.btn7.Location = new System.Drawing.Point(88, 122);
+            this.btn7.Name = "btn7";
+            this.btn7.Size = new System.Drawing.Size(54, 46);
+            this.btn7.Text = "7";
+            this.btn7.UseVisualStyleBackColor = false;
+            this.btn7.Click += new System.EventHandler(this.Number_Click);
+
+            this.btn8.BackColor = System.Drawing.Color.Silver;
+            this.btn8.ForeColor = System.Drawing.Color.RoyalBlue;
+            this.btn8.Location = new System.Drawing.Point(156, 122);
+            this.btn8.Name = "btn8";
+            this.btn8.Size = new System.Drawing.Size(54, 46);
+            this.btn8.Text = "8";
+            this.btn8.UseVisualStyleBackColor = false;
+            this.btn8.Click += new System.EventHandler(this.Number_Click);
+
+            this.btn9.BackColor = System.Drawing.Color.Silver;
+            this.btn9.ForeColor = System.Drawing.Color.RoyalBlue;
+            this.btn9.Location = new System.Drawing.Point(224, 122);
+            this.btn9.Name = "btn9";
+            this.btn9.Size = new System.Drawing.Size(54, 46);
+            this.btn9.Text = "9";
+            this.btn9.UseVisualStyleBackColor = false;
+            this.btn9.Click += new System.EventHandler(this.Number_Click);
+
+            this.btnDiv.BackColor = System.Drawing.Color.Silver;
+            this.btnDiv.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnDiv.Location = new System.Drawing.Point(292, 122);
+            this.btnDiv.Name = "btnDiv";
+            this.btnDiv.Size = new System.Drawing.Size(32, 46);
+            this.btnDiv.Text = "/";
+            this.btnDiv.UseVisualStyleBackColor = false;
+            this.btnDiv.Click += new System.EventHandler(this.Operator_Click);
+
+            this.btnSqrt.BackColor = System.Drawing.Color.Silver;
+            this.btnSqrt.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnSqrt.Location = new System.Drawing.Point(328, 122);
+            this.btnSqrt.Name = "btnSqrt";
+            this.btnSqrt.Size = new System.Drawing.Size(32, 46);
+            this.btnSqrt.Text = "sqrt";
+            this.btnSqrt.UseVisualStyleBackColor = false;
+            this.btnSqrt.Click += new System.EventHandler(this.btnSqrt_Click);
+
+            // Row 3
+            this.btnMA.BackColor = System.Drawing.Color.Silver;
+            this.btnMA.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnMA.Location = new System.Drawing.Point(20, 178);
+            this.btnMA.Name = "btnMA";
+            this.btnMA.Size = new System.Drawing.Size(54, 46);
+            this.btnMA.Text = "MA";
+            this.btnMA.UseVisualStyleBackColor = false;
+            this.btnMA.Click += new System.EventHandler(this.btnMA_Click);
+
+            this.btn4.BackColor = System.Drawing.Color.Silver;
+            this.btn4.ForeColor = System.Drawing.Color.RoyalBlue;
+            this.btn4.Location = new System.Drawing.Point(88, 178);
+            this.btn4.Name = "btn4";
+            this.btn4.Size = new System.Drawing.Size(54, 46);
+            this.btn4.Text = "4";
+            this.btn4.UseVisualStyleBackColor = false;
+            this.btn4.Click += new System.EventHandler(this.Number_Click);
+
+            this.btn5.BackColor = System.Drawing.Color.Silver;
+            this.btn5.ForeColor = System.Drawing.Color.RoyalBlue;
+            this.btn5.Location = new System.Drawing.Point(156, 178);
+            this.btn5.Name = "btn5";
+            this.btn5.Size = new System.Drawing.Size(54, 46);
+            this.btn5.Text = "5";
+            this.btn5.UseVisualStyleBackColor = false;
+            this.btn5.Click += new System.EventHandler(this.Number_Click);
+
+            this.btn6.BackColor = System.Drawing.Color.Silver;
+            this.btn6.ForeColor = System.Drawing.Color.RoyalBlue;
+            this.btn6.Location = new System.Drawing.Point(224, 178);
+            this.btn6.Name = "btn6";
+            this.btn6.Size = new System.Drawing.Size(54, 46);
+            this.btn6.Text = "6";
+            this.btn6.UseVisualStyleBackColor = false;
+            this.btn6.Click += new System.EventHandler(this.Number_Click);
+
+            this.btnMul.BackColor = System.Drawing.Color.Silver;
+            this.btnMul.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnMul.Location = new System.Drawing.Point(292, 178);
+            this.btnMul.Name = "btnMul";
+            this.btnMul.Size = new System.Drawing.Size(32, 46);
+            this.btnMul.Text = "*";
+            this.btnMul.UseVisualStyleBackColor = false;
+            this.btnMul.Click += new System.EventHandler(this.Operator_Click);
+
+            this.btnPercent.BackColor = System.Drawing.Color.Silver;
+            this.btnPercent.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnPercent.Location = new System.Drawing.Point(328, 178);
+            this.btnPercent.Name = "btnPercent";
+            this.btnPercent.Size = new System.Drawing.Size(32, 46);
+            this.btnPercent.Text = "%";
+            this.btnPercent.UseVisualStyleBackColor = false;
+            this.btnPercent.Click += new System.EventHandler(this.btnPercent_Click);
+
+            // Row 4
+            this.btnMS.BackColor = System.Drawing.Color.Silver;
+            this.btnMS.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnMS.Location = new System.Drawing.Point(20, 234);
+            this.btnMS.Name = "btnMS";
+            this.btnMS.Size = new System.Drawing.Size(54, 46);
+            this.btnMS.Text = "MS";
+            this.btnMS.UseVisualStyleBackColor = false;
+            this.btnMS.Click += new System.EventHandler(this.btnMS_Click);
+
+            this.btn1.BackColor = System.Drawing.Color.Silver;
+            this.btn1.ForeColor = System.Drawing.Color.RoyalBlue;
+            this.btn1.Location = new System.Drawing.Point(88, 234);
+            this.btn1.Name = "btn1";
+            this.btn1.Size = new System.Drawing.Size(54, 46);
+            this.btn1.Text = "1";
+            this.btn1.UseVisualStyleBackColor = false;
+            this.btn1.Click += new System.EventHandler(this.Number_Click);
+
+            this.btn2.BackColor = System.Drawing.Color.Silver;
+            this.btn2.ForeColor = System.Drawing.Color.RoyalBlue;
+            this.btn2.Location = new System.Drawing.Point(156, 234);
+            this.btn2.Name = "btn2";
+            this.btn2.Size = new System.Drawing.Size(54, 46);
+            this.btn2.Text = "2";
+            this.btn2.UseVisualStyleBackColor = false;
+            this.btn2.Click += new System.EventHandler(this.Number_Click);
+
+            this.btn3.BackColor = System.Drawing.Color.Silver;
+            this.btn3.ForeColor = System.Drawing.Color.RoyalBlue;
+            this.btn3.Location = new System.Drawing.Point(224, 234);
+            this.btn3.Name = "btn3";
+            this.btn3.Size = new System.Drawing.Size(54, 46);
+            this.btn3.Text = "3";
+            this.btn3.UseVisualStyleBackColor = false;
+            this.btn3.Click += new System.EventHandler(this.Number_Click);
+
+            this.btnSub.BackColor = System.Drawing.Color.Silver;
+            this.btnSub.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnSub.Location = new System.Drawing.Point(292, 234);
+            this.btnSub.Name = "btnSub";
+            this.btnSub.Size = new System.Drawing.Size(32, 46);
+            this.btnSub.Text = "-";
+            this.btnSub.UseVisualStyleBackColor = false;
+            this.btnSub.Click += new System.EventHandler(this.Operator_Click);
+
+            this.btn0Right.BackColor = System.Drawing.Color.Silver;
+            this.btn0Right.ForeColor = System.Drawing.Color.IndianRed;
+            this.btn0Right.Location = new System.Drawing.Point(328, 234);
+            this.btn0Right.Name = "btn0Right";
+            this.btn0Right.Size = new System.Drawing.Size(32, 46);
+            this.btn0Right.Text = "0";
+            this.btn0Right.UseVisualStyleBackColor = false;
+            this.btn0Right.Click += new System.EventHandler(this.Number_Click);
+
+            // Row 5
+            this.btnMPlus.BackColor = System.Drawing.Color.Silver;
+            this.btnMPlus.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnMPlus.Location = new System.Drawing.Point(20, 290);
+            this.btnMPlus.Name = "btnMPlus";
+            this.btnMPlus.Size = new System.Drawing.Size(54, 46);
+            this.btnMPlus.Text = "M+";
+            this.btnMPlus.UseVisualStyleBackColor = false;
+            this.btnMPlus.Click += new System.EventHandler(this.btnMPlus_Click);
+
+            this.btn0Left.BackColor = System.Drawing.Color.Silver;
+            this.btn0Left.ForeColor = System.Drawing.Color.IndianRed;
+            this.btn0Left.Location = new System.Drawing.Point(88, 290);
+            this.btn0Left.Name = "btn0Left";
+            this.btn0Left.Size = new System.Drawing.Size(54, 46);
+            this.btn0Left.Text = "0";
+            this.btn0Left.UseVisualStyleBackColor = false;
+            this.btn0Left.Click += new System.EventHandler(this.Number_Click);
+
+            this.btnSquare.BackColor = System.Drawing.Color.Silver;
+            this.btnSquare.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnSquare.Location = new System.Drawing.Point(156, 290);
+            this.btnSquare.Name = "btnSquare";
+            this.btnSquare.Size = new System.Drawing.Size(54, 46);
+            this.btnSquare.Text = "^2";
+            this.btnSquare.UseVisualStyleBackColor = false;
+            this.btnSquare.Click += new System.EventHandler(this.btnSquare_Click);
+
+            this.btnDot.BackColor = System.Drawing.Color.Silver;
+            this.btnDot.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnDot.Location = new System.Drawing.Point(224, 290);
+            this.btnDot.Name = "btnDot";
+            this.btnDot.Size = new System.Drawing.Size(54, 46);
+            this.btnDot.Text = ".";
+            this.btnDot.UseVisualStyleBackColor = false;
+            this.btnDot.Click += new System.EventHandler(this.Number_Click);
+
+            this.btnAdd.BackColor = System.Drawing.Color.Silver;
+            this.btnAdd.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnAdd.Location = new System.Drawing.Point(292, 290);
+            this.btnAdd.Name = "btnAdd";
+            this.btnAdd.Size = new System.Drawing.Size(32, 46);
+            this.btnAdd.Text = "+";
+            this.btnAdd.UseVisualStyleBackColor = false;
+            this.btnAdd.Click += new System.EventHandler(this.Operator_Click);
+
+            this.btnEqual.BackColor = System.Drawing.Color.Silver;
+            this.btnEqual.ForeColor = System.Drawing.Color.IndianRed;
+            this.btnEqual.Location = new System.Drawing.Point(328, 290);
+            this.btnEqual.Name = "btnEqual";
+            this.btnEqual.Size = new System.Drawing.Size(32, 46);
+            this.btnEqual.Text = "=";
+            this.btnEqual.UseVisualStyleBackColor = false;
+            this.btnEqual.Click += new System.EventHandler(this.btnEqual_Click);
+
             // Form1
-            // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
-            AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(357, 450);
-            Controls.Add(button27);
-            Controls.Add(button26);
-            Controls.Add(button25);
-            Controls.Add(button24);
-            Controls.Add(button23);
-            Controls.Add(button22);
-            Controls.Add(button21);
-            Controls.Add(button20);
-            Controls.Add(button19);
-            Controls.Add(button18);
-            Controls.Add(button17);
-            Controls.Add(button16);
-            Controls.Add(button15);
-            Controls.Add(button14);
-            Controls.Add(button13);
-            Controls.Add(button12);
-            Controls.Add(button11);
-            Controls.Add(button10);
-            Controls.Add(button9);
-            Controls.Add(button8);
-            Controls.Add(button7);
-            Controls.Add(button6);
-            Controls.Add(button5);
-            Controls.Add(button4);
-            Controls.Add(button3);
-            Controls.Add(txtDisplay);
-            Controls.Add(button2);
-            Controls.Add(button1);
-            Name = "Form1";
-            Text = "Calculator";
-            ResumeLayout(false);
-            PerformLayout();
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.Gainsboro;
+            this.ClientSize = new System.Drawing.Size(380, 356);
+            this.Controls.Add(this.btnEqual);
+            this.Controls.Add(this.btnAdd);
+            this.Controls.Add(this.btnDot);
+            this.Controls.Add(this.btnSquare);
+            this.Controls.Add(this.btn0Left);
+            this.Controls.Add(this.btnMPlus);
+            this.Controls.Add(this.btn0Right);
+            this.Controls.Add(this.btnSub);
+            this.Controls.Add(this.btn3);
+            this.Controls.Add(this.btn2);
+            this.Controls.Add(this.btn1);
+            this.Controls.Add(this.btnMS);
+            this.Controls.Add(this.btnPercent);
+            this.Controls.Add(this.btnMul);
+            this.Controls.Add(this.btn6);
+            this.Controls.Add(this.btn5);
+            this.Controls.Add(this.btn4);
+            this.Controls.Add(this.btnMA);
+            this.Controls.Add(this.btnSqrt);
+            this.Controls.Add(this.btnDiv);
+            this.Controls.Add(this.btn9);
+            this.Controls.Add(this.btn8);
+            this.Controls.Add(this.btn7);
+            this.Controls.Add(this.btnMC);
+            this.Controls.Add(this.btnC);
+            this.Controls.Add(this.btnCE);
+            this.Controls.Add(this.btnBackspace);
+            this.Controls.Add(this.textBox1);
+            this.Name = "Form1";
+            this.Text = "Form1";
+            this.ResumeLayout(false);
+            this.PerformLayout();
         }
-
-        #endregion
-
-        private Button button1;
-        private Button button2;
-        private TextBox txtDisplay;
-        private Button button3;
-        private Button button4;
-        private Button button5;
-        private Button button6;
-        private Button button7;
-        private Button button8;
-        private Button button9;
-        private Button button10;
-        private Button button11;
-        private Button button12;
-        private Button button13;
-        private Button button14;
-        private Button button15;
-        private Button button16;
-        private Button button17;
-        private Button button18;
-        private Button button19;
-        private Button button20;
-        private Button button21;
-        private Button button22;
-        private Button button23;
-        private Button button24;
-        private Button button25;
-        private Button button26;
-        private Button button27;
     }
 }
